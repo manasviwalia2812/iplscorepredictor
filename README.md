@@ -48,8 +48,58 @@ Explain that the goal is to predict the final total score of an IPL match based 
 ## Data Source
 *   IPL dataset from Kaggle (2008-2020): [Link](https://www.kaggle.com/patrickb1912/ipl-complete-dataset-20082020)
 
-## How to use
-1. Run `python app.py`.
-2. Open `http://127.0.0.1:5000` in your browser.
-3. Select venue, batting team, bowling team, and current match stats.
-4. Click **Predict Score**.
+## 🚀 Getting Started
+
+Follow these steps to set up and run the IPL Score Predictor on your local machine.
+
+### 1. Prerequisites
+- **Python 3.14** (The project was developed/tested with this version)
+
+### 2. Setup (If you downloaded the ZIP)
+1. **Extract** the downloaded ZIP file to a folder.
+2. **Open a Terminal** (Command Prompt or PowerShell) inside that folder.
+
+### 3. Create & Activate Virtual Environment
+It is highly recommended to use a virtual environment to keep your project dependencies isolated.
+
+**Windows (PowerShell):**
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+```
+
+**Windows (Command Prompt):**
+```cmd
+python -m venv venv
+.\venv\Scripts\activate
+```
+
+**Linux/macOS:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 4. Install Requirements
+Once the virtual environment is active, install all the required libraries:
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the Application
+Start the Flask development server:
+```bash
+python app.py
+```
+
+### 6. Usage
+1. Open your browser and go to: [http://127.0.0.1:5000](http://127.0.0.1:5000)
+2. Select the **Venue**, **Batting Team**, and **Bowling Team**.
+3. Enter the current match status (Overs, Runs, Wickets).
+4. Click **Predict Score** to see the estimated final total!
+
+---
+
+### ⚠️ Common Issues
+- **Port 5000 already in use**: If you see an error like `Address already in use`, it means another app is using port 5000. You can change the port in `app.py` or stop the other application.
+- **Python Version**: If you have multiple versions of Python installed, make sure to use the one that matches the project's requirements.
